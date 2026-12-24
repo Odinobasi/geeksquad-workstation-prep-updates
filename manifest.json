@@ -1,15 +1,12 @@
 {
-  "version": "1.1.1",
-  "releasedAt": "2026-12-24T17:37:52Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.1/Workstation-Prep-v1.1.1.zip",
-  "sha256": "AB8D8FD461A103FA66A144F544709577BE9A75034174CE0B33D951A6D7E36769",
+  "version": "1.1.2",
+  "releasedAt": "2026-12-24T17:48:25Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.2/Workstation-Prep-v1.1.2.zip",
+  "sha256": "8FD613D0A10070465C9322A112C21E1706EFACAECEDFBDE738246CEE84F28127",
   "changelog": [
-    "Fixed the Windows 11 taskbar left-alignment step: TaskbarAl is now also written for the signed-in desktop user when the tool runs as a different administrator account, the value is verified, Windows is notified of the change, and Explorer is restarted safely without false warnings",
-    "AC power: the screen now turns off after 10 minutes while sleep and hibernate stay set to Never; laptops get sensible battery settings and desktops without a battery no longer show unrelated warnings",
-    "Notification and location settings are also applied to the signed-in desktop user when the tool runs as a different administrator account",
-    "WinGet is found reliably when running elevated, and 'no applicable updates found' is no longer reported as a warning or failure",
-    "BitLocker: falls back to manage-bde when the BitLocker PowerShell module is missing, so drives are still decrypted",
-    "Internet check no longer logs a warning when one test address fails but another succeeds",
-    "Update messages keep technical update-server addresses out of the display and log"
+    "The window now sizes and positions itself to fit the usable screen area, taking Windows display scaling into account, so the title bar is never cut off the top edge on small or high-DPI screens",
+    "Minimum window size is lowered automatically when the screen is smaller, and the window is checked again when it opens so it always stays inside the screen",
+    "The left column (system information and task list) scrolls when the screen is short, so every control stays reachable",
+    "The AC power step now also sets the screen brightness to 100 percent; desktops, external monitors and virtual machines without a brightness controller are skipped quietly with no warning"
   ]
 }
