@@ -1,0 +1,13 @@
+{
+  "version": "1.1.0",
+  "releasedAt": "2026-12-24T17:21:28Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.0/Workstation-Prep-v1.1.0.zip",
+  "sha256": "CE5E920978C1CFA1D0429029469388F2AD38741628A93E4DB54389DB342DAF11",
+  "changelog": [
+    "Official Geek Squad logo in the upper left of the window (also used as the window icon)",
+    "Version number shown in the window title and header",
+    "Automatic updates: checked in the background at launch and with the new Check for Updates button; a newer version is downloaded, checksum-verified and installed automatically, then Workstation Prep closes and reopens the updated version by itself",
+    "Previous files are backed up into Backup before an update is installed",
+    "After Chris Titus WinUtil is launched, Workstation Prep closes automatically so only the WinUtil window stays open"
+  ]
+}
