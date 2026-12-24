@@ -1,13 +1,15 @@
 {
-  "version": "1.1.0",
-  "releasedAt": "2026-12-24T17:21:28Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.0/Workstation-Prep-v1.1.0.zip",
-  "sha256": "CE5E920978C1CFA1D0429029469388F2AD38741628A93E4DB54389DB342DAF11",
+  "version": "1.1.1",
+  "releasedAt": "2026-12-24T17:37:52Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.1/Workstation-Prep-v1.1.1.zip",
+  "sha256": "AB8D8FD461A103FA66A144F544709577BE9A75034174CE0B33D951A6D7E36769",
   "changelog": [
-    "Official Geek Squad logo in the upper left of the window (also used as the window icon)",
-    "Version number shown in the window title and header",
-    "Automatic updates: checked in the background at launch and with the new Check for Updates button; a newer version is downloaded, checksum-verified and installed automatically, then Workstation Prep closes and reopens the updated version by itself",
-    "Previous files are backed up into Backup before an update is installed",
-    "After Chris Titus WinUtil is launched, Workstation Prep closes automatically so only the WinUtil window stays open"
+    "Fixed the Windows 11 taskbar left-alignment step: TaskbarAl is now also written for the signed-in desktop user when the tool runs as a different administrator account, the value is verified, Windows is notified of the change, and Explorer is restarted safely without false warnings",
+    "AC power: the screen now turns off after 10 minutes while sleep and hibernate stay set to Never; laptops get sensible battery settings and desktops without a battery no longer show unrelated warnings",
+    "Notification and location settings are also applied to the signed-in desktop user when the tool runs as a different administrator account",
+    "WinGet is found reliably when running elevated, and 'no applicable updates found' is no longer reported as a warning or failure",
+    "BitLocker: falls back to manage-bde when the BitLocker PowerShell module is missing, so drives are still decrypted",
+    "Internet check no longer logs a warning when one test address fails but another succeeds",
+    "Update messages keep technical update-server addresses out of the display and log"
   ]
 }
