@@ -1,14 +1,13 @@
 {
-  "version": "1.1.3",
-  "releasedAt": "2026-12-29T13:19:32Z",
-  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.3/Workstation-Prep-v1.1.3.zip",
-  "sha256": "A513C4855C9A4FB1096C3312E6BD65140C89FA41E7C0D874A62865BA865485CF",
+  "version": "1.1.4",
+  "releasedAt": "2026-12-31T19:52:14Z",
+  "zipUrl": "https://github.com/Odinobasi/geeksquad-workstation-prep-updates/releases/download/v1.1.4/Workstation-Prep-v1.1.4.zip",
+  "sha256": "E270EBCEFDCED77874879288E9706313998F5A731C440B5B2598C7E52156124B",
+  "size": 87874,
   "changelog": [
-    "PowerShell 7 and WinGet setup now run from plain, readable script files",
-    "WinUtil is downloaded to a file and checked before it opens",
-    "The clock sync task now runs a simple .cmd file",
-    "The Geek Squad logo is stored as a plain PNG file",
-    "The reopen step after an update now uses a plain script file",
-    "Includes all improvements from v1.1.2"
+    "After the program opens, older update backups and leftover update files are removed",
+    "Only the backup taken right before the latest update is kept",
+    "Live progress shows the download, extraction, installation and cleanup",
+    "Includes all improvements from v1.1.3"
   ]
 }
